@@ -20,7 +20,7 @@ namespace zadatak2
 
         private void Form3_Load(object sender, EventArgs e)
         {
-            string linija;
+            string linija=null;
             StreamReader sr = new StreamReader("ucenici.txt");
             linija = sr.ReadLine();
             List<string> lstStr = new List<string>();
@@ -35,9 +35,9 @@ namespace zadatak2
             sr.Close();
         }
 
-        private void btnObrisi3_Click(object sender, EventArgs e)
+        private void btnZatvori3_Click(object sender, EventArgs e)
         {
-            
+            this.Close();
         }
     }
 }

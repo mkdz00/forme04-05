@@ -27,11 +27,7 @@ namespace zadatak2
         private void prikazUčenikaToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Form Form3 = new Form3();
-            Form3.Show();
-
-           
-
-            
+            Form3.Show();            
         }
     }
 }

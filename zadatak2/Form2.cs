@@ -35,5 +35,15 @@ namespace zadatak2
             MessageBox.Show("Podaci su spremljeni!");
 
         }
+
+        private void btnZatvori_Click(object sender, EventArgs e)
+        {
+          
+        }
+
+        private void Form2_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

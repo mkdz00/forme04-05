@@ -92,6 +92,7 @@
             this.btnZatvori3.TabIndex = 4;
             this.btnZatvori3.Text = "Zatvori";
             this.btnZatvori3.UseVisualStyleBackColor = true;
+            this.btnZatvori3.Click += new System.EventHandler(this.btnZatvori3_Click);
             // 
             // btnObrisi3
             // 
@@ -101,7 +102,6 @@
             this.btnObrisi3.TabIndex = 5;
             this.btnObrisi3.Text = "Obriši";
             this.btnObrisi3.UseVisualStyleBackColor = true;
-            this.btnObrisi3.Click += new System.EventHandler(this.btnObrisi3_Click);
             // 
             // Form3
             // 
